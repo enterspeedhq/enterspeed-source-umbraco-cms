@@ -1,3 +1,5 @@
+# LEGACY
+# NOTE: This pipeline is disabled in Azure DevOps as the NuGet packages for V7 and V8 are marked as lagecy on NuGet
 variables:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
   majorVersion: 4
