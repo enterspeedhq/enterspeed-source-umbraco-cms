@@ -1,5 +1,6 @@
 # LEGACY
-# NOTE: This pipeline is disabled in Azure DevOps as the NuGet packages for V7 and V8 are marked as lagecy on NuGet
+# NOTE: This pipeline was disabled in Azure DevOps 2026-12-04 as the NuGet packages for V7 and V8 are marked as legacy on NuGet
+# Story: https://app.shortcut.com/enterspeed/story/14176/apply-the-package-support-model-and-keep-packages-on-the-cra-steward-route
 variables:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
   majorVersion: 4
